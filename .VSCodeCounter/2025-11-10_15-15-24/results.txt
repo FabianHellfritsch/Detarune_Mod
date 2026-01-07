@@ -1,0 +1,66 @@
+Date : 2025-11-10 15:15:24
+Directory : c:\Users\hellfritsch\Projekte\Deltarune_mod
+Total : 35 files,  3177 codes, 148 comments, 402 blanks, all 3727 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Python   |         35 |      3,177 |        148 |        402 |      3,727 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                          | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                             |         35 |      3,177 |        148 |        402 |      3,727 |
+| . (Files)                                                                                     |          1 |        891 |         40 |         53 |        984 |
+| Classes                                                                                       |         30 |      1,489 |         29 |        220 |      1,738 |
+| Classes (Files)                                                                               |          8 |        795 |         16 |         95 |        906 |
+| Classes\Animations                                                                            |          9 |        365 |          9 |         53 |        427 |
+| Classes\Bosses                                                                                |          2 |        180 |          0 |         32 |        212 |
+| Classes\Magic_Types                                                                           |         11 |        149 |          4 |         40 |        193 |
+| Utils                                                                                         |          4 |        797 |         79 |        129 |      1,005 |
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                      | language | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animation.py                              | Python   |        149 |          0 |         24 |        173 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\DefaultEnemyAttackAnimation.py | Python   |         24 |          0 |          5 |         29 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\JevilHurtAnimation.py          | Python   |         65 |          8 |         14 |         87 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\JevilWeakendIdleAnimation.py   | Python   |         30 |          0 |          5 |         35 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\LevitationAnimation.py         | Python   |         22 |          0 |          4 |         26 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\MultiPartAnimation.py          | Python   |         72 |          0 |         10 |         82 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\ShakingZoomAnimation.py        | Python   |         89 |          0 |          4 |         93 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\SleepAnimation.py              | Python   |          6 |          1 |          2 |          9 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\StackedAnimation.py            | Python   |         38 |          0 |          6 |         44 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Animations\WalkAnimation.py               | Python   |         19 |          0 |          3 |         22 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Attribute.py                              | Python   |          8 |          0 |          1 |          9 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Boss.py                                   | Python   |         70 |          2 |          5 |         77 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Bosses\Jevil.py                           | Python   |         93 |          0 |         13 |        106 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Bosses\SpamtonNeo.py                      | Python   |         87 |          0 |         19 |        106 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Enemy.py                                  | Python   |         69 |          0 |          9 |         78 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic.py                                  | Python   |          8 |          1 |          2 |         11 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\Burn.py                       | Python   |         15 |          0 |          3 |         18 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\CopyCat.py                    | Python   |         13 |          0 |          3 |         16 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\Curse.py                      | Python   |         14 |          0 |          3 |         17 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\EternalDarkness.py            | Python   |         21 |          1 |          7 |         29 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\HyperConcentration.py         | Python   |         10 |          0 |          3 |         13 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\Inferno.py                    | Python   |         15 |          0 |          5 |         20 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\Paralyze.py                   | Python   |         17 |          0 |          3 |         20 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\ThunderStorm.py               | Python   |         10 |          0 |          3 |         13 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\WaterBed.py                   | Python   |         19 |          0 |          4 |         23 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\WaterRing.py                  | Python   |          8 |          0 |          3 |         11 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Magic_Types\__init__.py                   | Python   |          7 |          3 |          3 |         13 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Player.py                                 | Python   |        403 |         12 |         48 |        463 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Popupnumber.py                            | Python   |         18 |          0 |          1 |         19 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Classes\Sword.py                                  | Python   |         70 |          1 |          5 |         76 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Spiel.py                                          | Python   |        891 |         40 |         53 |        984 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Utils\Animation.py                                | Python   |        479 |         44 |         65 |        588 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Utils\Popupnumber.py                              | Python   |         44 |          0 |         12 |         56 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Utils\Sounds.py                                   | Python   |         75 |          8 |          8 |         91 |
+| c:\Users\hellfritsch\Projekte\Deltarune_mod\Utils\Text.py                                     | Python   |        199 |         27 |         44 |        270 |
+| Total                                                                                         |          |      3,177 |        148 |        402 |      3,727 |
++-----------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
